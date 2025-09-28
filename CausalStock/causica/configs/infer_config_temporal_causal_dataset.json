@@ -1,0 +1,9 @@
+{
+    "batch_size": 16,
+    "Nsamples": 50,
+    "most_likely_graph": true,
+    "intervention_idxs": null,
+    "intervention_values": null,
+    "samples_per_graph_groups":10,
+    "movement":false
+}

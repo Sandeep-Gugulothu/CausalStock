@@ -1,0 +1,73 @@
+{
+  "model_hyperparams": {
+    "imputation": false,
+    "tau_gumbel": 0.25,
+    "lambda_dag": 10.0,
+    "lambda_sparse": 5,
+    "lambda_prior": 100000,
+    "spline_bins": 8,
+    "var_dist_A_mode": "temporal_three",
+    "base_distribution_type": "conditional_spline",
+    "norm_layers": true,
+    "res_connection": true,
+    "random_seed": [
+      10
+    ],
+    "cate_rff_n_features": 3000,
+    "cate_rff_lengthscale": [
+      0.1,
+      1
+    ],
+    "prior_A_confidence": 0.5,
+    "allow_instantaneous": false,
+    "lag": 5,
+    "conditional_spline_order": "quadratic",
+    "additional_spline_flow": 0,
+    "conditional_encoder_layer_sizes": [
+      332,
+      332
+    ],
+    "conditional_decoder_layer_sizes": [
+      332,
+      332
+    ],
+    "encoder_layer_sizes": [
+      332,
+      332
+    ],
+    "decoder_layer_sizes": [
+      332,
+      332
+    ],
+    "price_embed_size": 4,
+    "msgs_embed_size": 64,
+    "word_embed_size": 50,
+    "msg_rnn_layers": 1,
+    "num_of_head": 1,
+    "word_dropout": 0.3,
+    "att_dropout": 0,
+    "price_dropout": 0.3,
+    "gru_dropout": 0,
+    "use_in_bn": 0
+  },
+  "training_hyperparams": {
+    "learning_rate": 0.000001,
+    "likelihoods_learning_rate": 0.00001,
+    "batch_size": 32,
+    "stardardize_data_mean": false,
+    "stardardize_data_std": false,
+    "rho": 1.0,
+    "safety_rho": 10000000000000.0,
+    "alpha": 0.0,
+    "safety_alpha": 10000000000000.0,
+    "tol_dag": -1,
+    "progress_rate": 0.65,
+    "max_steps_auglag": 50,
+    "max_auglag_inner_epochs": 800,
+    "max_p_train_dropout": 0,
+    "reconstruction_loss_factor": 1.0,
+    "anneal_entropy": "noanneal"
+  },
+  "lambda_sparse": 1,
+  "lambda_prior": 1
+}
