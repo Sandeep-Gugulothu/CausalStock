@@ -142,7 +142,7 @@ full_name_dict = {
 # openai.api_key = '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'
 # openai.api_key = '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'
 # openai.api_key = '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'
-openai.api_key = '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'
+# openai.api_key = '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'
 
 # Define system prompt and prompt template
 sys_prompt = 'As a stock trading news analyst, you are a helpful and precise assistant. Your task is to analyze the correlation between news and the given stock, sentiment polarity of the news, importance of the news, the impact of the news on stock prices, and the duration of the news impact.'
